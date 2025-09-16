@@ -1,10 +1,17 @@
-﻿namespace mitt_git_repo
+﻿using System.Runtime.InteropServices;
+
+namespace mitt_git_repo
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            string text = "hej";
+            print(text);
+        }
+        public static void print(string text)
+        {
+            Console.WriteLine(text);
         }
     }
 }
